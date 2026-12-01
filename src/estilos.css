@@ -1,0 +1,117 @@
+:root {
+    --rojo-navidad: #8f1d24;
+    --rojo-oscuro: #681217;
+    --verde-pino: #1f4e3d;
+    --dorado-suave: #c8a24a;
+    --fondo-pagina: #f7f5f2;
+    --fondo-panel: #ffffff;
+    --texto-principal: #1e2229;
+    --texto-suave: #5c6470;
+    --borde-suave: #e2ddd5;
+}
+
+body {
+    background-color: var(--fondo-pagina);
+    color: var(--texto-principal);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+}
+
+/* Encabezado principal del sitio */
+header.bg-danger {
+    background: linear-gradient(135deg, var(--rojo-oscuro) 0%, var(--rojo-navidad) 65%, var(--verde-pino) 100%) !important;
+    border-bottom: 3px solid var(--dorado-suave);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+}
+
+/* Menú de navegación */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fondo-panel);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--borde-suave);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto-principal);
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+nav a:hover {
+    background-color: rgba(143, 29, 36, 0.08);
+    border-color: rgba(143, 29, 36, 0.25);
+    color: var(--rojo-navidad);
+}
+
+/* Tarjetas y contenedores */
+.card {
+    border-radius: 10px !important;
+    border-color: var(--borde-suave) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+.text-danger {
+    color: var(--rojo-navidad) !important;
+}
+
+.btn-danger {
+    background-color: var(--rojo-navidad);
+    border-color: var(--rojo-navidad);
+}
+
+.btn-danger:hover,
+.btn-danger:focus {
+    background-color: var(--rojo-oscuro);
+    border-color: var(--rojo-oscuro);
+}
+
+/* Barra lateral de redes sociales */
+aside.bg-light {
+    background-color: var(--fondo-panel) !important;
+    border: 1px solid var(--borde-suave);
+    border-top: 4px solid var(--verde-pino);
+}
+
+aside a {
+    color: var(--verde-pino);
+    font-weight: 500;
+}
+
+aside a:hover {
+    color: var(--rojo-navidad);
+    text-decoration: underline !important;
+}
+
+/* Carrusel y grilla */
+.carousel-item img,
+.card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.02);
+}
+
+/* Footer */
+footer.bg-dark {
+    background-color: #16191d !important;
+    border-top: 3px solid var(--dorado-suave);
+}
